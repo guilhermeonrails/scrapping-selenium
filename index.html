@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ImóvelJá — Portal de Imóveis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="marca">ImóvelJá</div>
+    <span class="slogan">O seu próximo lar começa aqui</span>
+  </header>
+
+  <main class="conteudo">
+
+    <!-- TELA DE LOGIN -------------------------------------------------
+         Os imóveis SÓ aparecem depois que o usuário faz login.
+         É um login "fake": qualquer usuário/senha funciona.
+         Isso simula um site real onde os dados ficam atrás de autenticação. -->
+    <section id="tela-login" class="card-login">
+      <h1>Área de Membros</h1>
+      <p class="aviso">Faça login para ver os imóveis disponíveis.</p>
+      <form id="form-login">
+        <label for="usuario">Usuário</label>
+        <input type="text" id="usuario" placeholder="digite qualquer usuário" required />
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" placeholder="digite qualquer senha" required />
+
+        <button type="submit" id="btn-entrar">Entrar</button>
+      </form>
+    </section>
+
+    <!-- TELA DE IMÓVEIS -----------------------------------------------
+         Começa ESCONDIDA (class="oculto").
+         Só aparece após o login. Mostra 3 imóveis de início;
+         o botão "Carregar mais" traz mais 3 via JavaScript. -->
+    <section id="tela-imoveis" class="oculto">
+      <h1>Imóveis Disponíveis</h1>
+      <div id="lista-imoveis" class="lista-imoveis"></div>
+      <button id="btn-carregar-mais" class="btn-carregar">Carregar mais</button>
+      <p id="fim-lista" class="oculto">✓ Todos os imóveis foram carregados.</p>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>MBA ESALQ - DSA</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
